@@ -36,6 +36,11 @@ p {
   margin: 0;
 }
 
+h1 small {
+  color: #526179;
+  font-size: 0.55em;
+}
+
 button {
   min-height: 2.75rem;
   padding: 0.65rem 1rem;
