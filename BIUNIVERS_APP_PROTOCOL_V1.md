@@ -1,4 +1,4 @@
-# Biunivers Static App Protocol v1
+# Biunivers Static App Protocol v1 (invalid acceptance fixture)
 
 状态：草案
 
